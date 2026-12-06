@@ -10,11 +10,11 @@ One concrete Indonesian recipe — Nasi Goreng Kampung — written by a small Py
 
 NASI GORENG KAMPUNG (2 porsi)
 
-Bahan: 400 g nasi putih dingin semalam, 2 butir telur, 100 g ayam suwir, 3 siung bawang putih, 4 siung bawang merah, 2 cabai merah, 2 sdm kecap manis, 1 sdt kecap asin, 1 sdt terasi bakar, 2 batang daun bawang, 3 sdm minyak, kerupuk dan mentimun untuk penyajian.
+Bahan: 400 g nasi putih dingin semalam, 2 butir telur, 100 g dada ayam fillet, potong dadu 1 cm, 3 siung bawang putih, 4 siung bawang merah, 2 cabai merah, 2 sdm kecap manis, 1 sdt kecap asin, 1 sdt terasi bakar, 2 batang daun bawang, 3 sdm minyak, kerupuk secukupnya dan 1/2 mentimun, iris tipis, untuk penyajian.
 
-1. Haluskan bawang putih, bawang merah, cabai, dan terasi.
+1. Haluskan dengan ulekan bawang putih, bawang merah, cabai, dan terasi.
 2. Panaskan minyak di wajan api besar, tumis bumbu 1 menit sampai harum.
-3. Masukkan ayam, aduk 1 menit, lalu telur; orak-arik sampai setengah matang.
+3. Masukkan ayam, masak 2 menit sampai matang, lalu telur; orak-arik sampai setengah matang.
 4. Masukkan nasi, kecap manis, dan kecap asin; aduk cepat 3-4 menit sampai tiap butir terlapis cokelat dan berasap.
 5. Masukkan daun bawang, aduk 30 detik, angkat.
 
